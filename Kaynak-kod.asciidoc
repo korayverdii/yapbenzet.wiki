@@ -1,0 +1,11 @@
+[source,]
+----
+#include<iostream>
+using namespace std;
+ 
+int main ()
+{
+	cout << "merhaba C++";
+	return 0;
+}
+----
