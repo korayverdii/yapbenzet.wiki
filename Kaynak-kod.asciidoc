@@ -9,3 +9,10 @@ int main ()
 	return 0;
 }
 ----
+
+[source,]
+----
+chmod +x myscript.sh
+ls -l myscript.sh
+-rwxr-xr-x 1 koray koray 112 May 10 21:12 myscript.sh
+----
